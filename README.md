@@ -303,30 +303,4 @@ pytest tests/ -v --cov=src --cov=api --cov-report=term-missing
 ![alt text](</docs/screenshots/Screenshot 2026-08-23 192345.png>)
 ---
 
-## 🤝 Contributing
-
-Contributions are welcome! Please follow these steps:
-
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/NewPlaybook`)
-3. Commit your Changes (`git commit -m 'feat: Add cloud lateral movement playbook'`)
-4. Push to the Branch (`git push origin feature/NewPlaybook`)
-5. Open a Pull Request
-
----
-
-## 📄 License
-
-Distributed under the **MIT License**. See [`LICENSE`](LICENCE.md) for details.
-
----
-
-## 👤 Author
-
-**Mehdi Mejri**  
-- GitHub: [@Mejri-Mehdi](https://github.com/Mejri-Mehdi)  
-- LinkedIn: [in/mehdi-mejri](https://www.linkedin.com/in/mehdi-mejri)  
-
-----
- 
 <p align="center"> <sub>Built with passion ❤️ for security automation and incident response by <a href="https://github.com/Mejri-Mehdi">Mejri Mehdi</a></sub> </p>
